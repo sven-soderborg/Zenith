@@ -1,0 +1,13 @@
+backend/venv/
+backend/app.db
+backend/media/
+backend/web/
+backend/yt_cookies.txt
+backend/*.log
+frontend/node_modules/
+frontend/dist/
+.git/
+.claude/
+**/__pycache__/
+*.pyc
+*.pyo

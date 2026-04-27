@@ -1,0 +1,16 @@
+services:
+  zenith:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      # Override .env so the server binds to all interfaces inside the container
+      HOST: 0.0.0.0
+    env_file:
+      - backend/.env
+    volumes:
+      # Persistent data — survives container rebuilds
+      - ./backend/data:/app/backend/data
+      - ./backend/media:/app/backend/media
+      - ./backend/web:/app/backend/web
+    restart: unless-stopped
